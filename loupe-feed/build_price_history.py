@@ -190,6 +190,7 @@ PRICE_EPOCHS = [
     "2026-09-05",  # fx-refresh — fx_to_usd re-fetched (ECB 2026-09-04); every brand in a moved currency steps by one ratio on this day
     "2026-10-01",  # fx-refresh — fx_to_usd re-fetched; every brand in a moved currency steps by one ratio on this day
     "2026-11-10",  # fx-refresh — fx_to_usd re-fetched; every brand in a moved currency steps by one ratio on this day
+    "2026-12-02",  # fx-refresh — fx_to_usd re-fetched; every brand in a moved currency steps by one ratio on this day
 ]
 
 # Dates on or after which the SAMPLING methodology changed — WHICH products we

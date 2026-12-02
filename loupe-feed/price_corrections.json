@@ -230,6 +230,86 @@
         "Marfa Istanbul": 0.977648
       },
       "note": "Scheduled FX refresh by refresh_fx.py. Every price in these currencies steps by the brand ratio above on this day. It is our own arithmetic, never a markdown: void price comparisons across it (PRICE_EPOCHS) and never report it as a sale."
+    },
+    {
+      "day": "2026-12-02",
+      "kind": "fx-table-refresh",
+      "asOf": "2026-12-01",
+      "sources": {
+        "frankfurter(ECB)": "https://api.frankfurter.app/latest?from=USD",
+        "open.er-api.com": "https://open.er-api.com/v6/latest/USD"
+      },
+      "maxAbsPct": 4.3,
+      "rates": {
+        "SEK": {
+          "from": 0.101792,
+          "to": 0.097418,
+          "pct": -4.3
+        },
+        "AUD": {
+          "from": 0.689417,
+          "to": 0.664938,
+          "pct": -3.55
+        },
+        "NZD": {
+          "from": 0.561293,
+          "to": 0.544336,
+          "pct": -3.02
+        },
+        "GBP": {
+          "from": 1.341598,
+          "to": 1.305551,
+          "pct": -2.69
+        },
+        "EUR": {
+          "from": 1.119294,
+          "to": 1.090703,
+          "pct": -2.55
+        },
+        "DKK": {
+          "from": 0.149734,
+          "to": 0.145939,
+          "pct": -2.53
+        },
+        "TRY": {
+          "from": 0.019945,
+          "to": 0.019672,
+          "pct": -1.37
+        },
+        "JPY": {
+          "from": 0.006331,
+          "to": 0.006255,
+          "pct": -1.2
+        },
+        "CAD": {
+          "from": 0.709069,
+          "to": 0.70141,
+          "pct": -1.08
+        },
+        "EGP": {
+          "from": 0.018494,
+          "to": 0.018492,
+          "pct": -0.01
+        }
+      },
+      "brands": {
+        "Anna October": 0.974456,
+        "Bec + Bridge": 0.964493,
+        "Darbary Paris": 0.974456,
+        "Deiji Studios": 0.964493,
+        "Donde Esteban": 0.973131,
+        "Entremains": 0.974456,
+        "Flattered": 0.95703,
+        "Kernemilk": 0.974655,
+        "Moja Rowa": 0.974456,
+        "Phoebe Philo": 0.973131,
+        "Róhe": 0.974456,
+        "SIEDRÉS": 0.974456,
+        "Sir the Label": 0.964493,
+        "St. Agni": 0.964493,
+        "Stine Goya": 0.974655
+      },
+      "note": "Scheduled FX refresh by refresh_fx.py. Every price in these currencies steps by the brand ratio above on this day. It is our own arithmetic, never a markdown: void price comparisons across it (PRICE_EPOCHS) and never report it as a sale."
     }
   ],
   "corrections": [
