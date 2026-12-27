@@ -127,10 +127,12 @@
     },
     {
       "brand": "Sir the Label",
-      "domain": "sirthelabel.com",
-      "currency": "AUD",
+      "domain": "us.sirthelabel.com",
+      "shopChangedOn": "2026-12-27",
+      "_us_shop_note": "2026-12-27: points at the shop US visitors are redirected to. The home shop (sirthelabel.com) redirects US shoppers on product PAGES but not on cart.js, so the currency probe agreed with AUD while shoppers were charged different US prices.",
+      "currency": "USD",
       "currencyVerified": true,
-      "currencyCheckedAt": "2026-08-06"
+      "currencyCheckedAt": "2026-12-27"
     },
     {
       "brand": "Cou Cou Intimates",
@@ -190,11 +192,12 @@
     },
     {
       "brand": "SIEDRÉS",
-      "domain": "siedres.com",
-      "_currency_note": "Corrected 2026-07-29: was UNTAGGED (defaulted to USD) but siedres.com/cart.js?country=US reports EUR and products.json?country=US keeps publishing EUR — every SIEDRÉS price shipped 8% LOW.",
-      "currency": "EUR",
+      "domain": "us.siedres.com",
+      "shopChangedOn": "2026-12-27",
+      "_us_shop_note": "2026-12-27: points at the shop US visitors are redirected to. The home shop (siedres.com) redirects US shoppers on product PAGES but not on cart.js, so the currency probe agreed with EUR while shoppers were charged different US prices.",
+      "currency": "USD",
       "currencyVerified": true,
-      "currencyCheckedAt": "2026-08-06"
+      "currencyCheckedAt": "2026-12-27"
     },
     {
       "brand": "With Jéan",
@@ -226,10 +229,12 @@
     },
     {
       "brand": "Bec + Bridge",
-      "domain": "becandbridge.com.au",
-      "currency": "AUD",
+      "domain": "www.becandbridge.com",
+      "shopChangedOn": "2026-12-27",
+      "_us_shop_note": "2026-12-27: points at the shop US visitors are redirected to. The home shop (becandbridge.com.au) redirects US shoppers on product PAGES but not on cart.js, so the currency probe agreed with AUD while shoppers were charged different US prices.",
+      "currency": "USD",
       "currencyVerified": true,
-      "currencyCheckedAt": "2026-08-06"
+      "currencyCheckedAt": "2026-12-27"
     },
     {
       "brand": "Damson Madder",
@@ -1007,10 +1012,12 @@
     },
     {
       "brand": "Flattered",
-      "domain": "flattered.com",
-      "currency": "SEK",
+      "domain": "us.flattered.com",
+      "shopChangedOn": "2026-12-27",
+      "_us_shop_note": "2026-12-27: points at the shop US visitors are redirected to. The home shop (flattered.com) redirects US shoppers on product PAGES but not on cart.js, so the currency probe agreed with SEK while shoppers were charged different US prices.",
+      "currency": "USD",
       "currencyVerified": true,
-      "currencyCheckedAt": "2026-08-06"
+      "currencyCheckedAt": "2026-12-27"
     },
     {
       "brand": "ALOHAS",
@@ -1252,10 +1259,12 @@
     },
     {
       "brand": "Marfa Istanbul",
-      "domain": "marfaistanbul.co",
-      "currency": "TRY",
+      "domain": "int.marfaistanbul.co",
+      "shopChangedOn": "2026-12-27",
+      "_us_shop_note": "2026-12-27: points at the shop US visitors are redirected to. The home shop (marfaistanbul.co) redirects US shoppers on product PAGES but not on cart.js, so the currency probe agreed with TRY while shoppers were charged different US prices.",
+      "currency": "USD",
       "currencyVerified": true,
-      "currencyCheckedAt": "2026-08-06"
+      "currencyCheckedAt": "2026-12-27"
     },
     {
       "brand": "Nou",

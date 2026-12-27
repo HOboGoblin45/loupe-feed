@@ -178,9 +178,19 @@ for b, c in by_brand.items():
         continue
     # The table's "right" currency must be what brands.json now says, or the
     # archive would be corrected toward a value the live feed disagrees with.
-    check(f"{b}: correction agrees with the corrected annotation",
-          e.get("currency") == c["rightCurrency"],
-          f"brands.json={e.get('currency')} corrections={c['rightCurrency']}")
+    # Unless we have since moved to another of the brand's shops, which sells in
+    # its own currency. Then the correction still describes the OLD shop, and is
+    # safe only while every row it can touch was priced before the move. Rows
+    # carry a currency from the day the table was generated, so the move must
+    # come after that day.
+    if e.get("shopChangedOn"):
+        check(f"{b}: the shop changed only after rows began to carry a currency",
+              e["shopChangedOn"] > corr["generatedAt"],
+              f"shopChangedOn={e['shopChangedOn']} generatedAt={corr['generatedAt']}")
+    else:
+        check(f"{b}: correction agrees with the corrected annotation",
+              e.get("currency") == c["rightCurrency"],
+              f"brands.json={e.get('currency')} corrections={c['rightCurrency']}")
     check(f"{b}: factor == rightFx / wrongFx",
           abs(c["factor"] - c["rightFx"] / c["wrongFx"]) < 1e-6,
           f"factor={c['factor']}")
@@ -388,10 +398,23 @@ check("an off-peg quote does not move the pin",
 check("an off-peg quote is shouted about",
       any("OFF ITS PEG" in n for n in _notes), str(_notes))
 
+# Five brands send US visitors to a separate US shop with its own dollar prices.
+# Pointing one back at the home shop would quietly show prices up to 40% too low
+# again: the currency probe cannot see it, because cart.js does not redirect.
+for _b, _shop in {"Bec + Bridge": "www.becandbridge.com",
+                  "Sir the Label": "us.sirthelabel.com",
+                  "SIEDRÉS": "us.siedres.com",
+                  "Flattered": "us.flattered.com",
+                  "Marfa Istanbul": "int.marfaistanbul.co"}.items():
+    _e = cfg_by_brand.get(_b) or {}
+    check(f"{_b} is read from the shop US visitors land on, in dollars",
+          (_e.get("domain"), _e.get("currency")) == (_shop, "USD"),
+          f"{_e.get('domain')} {_e.get('currency')}")
+
 _impact = fx.brand_impact(cfg, _rows)
 check("a brand's factor is new/old for ITS currency",
-      abs(_impact["Sir the Label"]["factor"] - 0.720357 / 0.66) < 1e-6,
-      str(_impact.get("Sir the Label")))
+      abs(_impact["St. Agni"]["factor"] - 0.720357 / 0.66) < 1e-6,
+      str(_impact.get("St. Agni")))
 check("a USD brand is never re-priced by an FX refresh",
       not any(v["currency"] == "USD" for v in _impact.values()))
 check("a currency with no quote re-prices nobody",
@@ -407,7 +430,11 @@ _guards, _blocked = fx.digest_guard_entries(
 check("a rate RISE writes no digest guard", _guards == [], str(_guards))
 
 _fall = fx.compare_table({"USD": 1.0, "TRY": 0.02102}, {"TRY": 0.0168})
-_fall_impact = fx.brand_impact(cfg, _fall)
+# A fixed one-brand roster: no brand on the real one is priced in lira any more,
+# and what this pins is the rule, not who happens to be subject to it.
+_lira_cfg = {**cfg, "brands": [{"brand": "Marfa Istanbul", "domain": "shop.test",
+                                "currency": "TRY"}]}
+_fall_impact = fx.brand_impact(_lira_cfg, _fall)
 _guards, _blocked = fx.digest_guard_entries("2026-09-05", _fall, _fall_impact, set())
 check("a rate FALL past the digest's threshold writes a guard",
       len(_guards) == 1 and _guards[0]["brand"] == "Marfa Istanbul", str(_guards))

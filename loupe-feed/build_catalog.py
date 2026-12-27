@@ -1650,7 +1650,7 @@ INVENTORY_STORES = [
     "deijistudios.com", "frankiesbikinis.com", "khaite.com", "laurenmanoogian.com",
     "maguireshoes.com", "marthacalvo.com", "miaou.com", "mondo-mondo.com",
     "mounser.com", "nuukjewellery.com", "orseundiris.com", "priscavera.com",
-    "ratandboa.com", "shopalexis.com", "shopanonie.com", "sirthelabel.com",
+    "ratandboa.com", "shopalexis.com", "shopanonie.com", "us.sirthelabel.com",
     "sophiebuhai.com", "st-agni.com", "staud.clothing", "stinegoya.com",
     "swfboutique.com", "thefrankieshop.com", "thelinebyk.com", "www.wolfcircus.com",
 ]
