@@ -36,6 +36,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
+import cutout_quality
 import square_source
 from alert_factors import alert_factors
 
@@ -2949,12 +2950,18 @@ def main():
         _cut_ref = _cut_sha if _cut_sha else "cutouts"
         _cut_base = f"https://cdn.jsdelivr.net/gh/HOboGoblin45/loupe-feed@{_cut_ref}/img/"
         _cut_n = 0
+        _cut_ready = 0  # ready in the manifest, shown or not
         for product in products:
             info = _cut.get(product["id"])
             if not info:
                 continue
-            product["cutoutStatus"] = info.get("status", "fallback")
             if info.get("status") == "ready":
+                _cut_ready += 1
+            # A cutout with holes or a cropped edge is worse than the whole photo,
+            # so only the clean ones go out (see cutout_quality.py).
+            _show = cutout_quality.showable(info)
+            product["cutoutStatus"] = "ready" if _show else "fallback"
+            if _show:
                 # PERCENT-ENCODE the id (2026-07-29). slugify() is Unicode-aware —
                 # 'é'.isalnum() is True — so accented brands keep their accents in the
                 # product id (pärlemor-…, démodémodé-…, siedrés-…, with-jéan-…). The
@@ -2975,21 +2982,22 @@ def main():
         # Plausibility guard: a healthy manifest never loses half its ready cutouts
         # overnight (the backfill only grows). A collapse means a partial/empty
         # publish — carry yesterday's cutouts forward rather than stripping them.
-        if _prev_ready and _cut_n < 0.5 * _prev_ready:
+        # Counted before the quality filter: rejecting bad cuts is not a collapse.
+        if _prev_ready and _cut_ready < 0.5 * _prev_ready:
             _carried = _carry_prev_cutouts()
             print(
-                f"WARNING: cutout manifest unavailable/implausible (merged {_cut_n} "
+                f"WARNING: cutout manifest unavailable/implausible (found {_cut_ready} "
                 f"ready vs {_prev_ready} previously) — carried {_carried} cutoutUrls "
                 f"from previous catalog",
                 file=sys.stderr,
             )
             summary.append(
-                f"  -> merged {_cut_n} ready cutouts but that is <50% of the previous "
+                f"  -> found {_cut_ready} ready cutouts but that is <50% of the previous "
                 f"{_prev_ready}; carried {_carried} forward (implausible manifest)"
             )
         else:
             summary.append(
-                f"  -> merged {_cut_n} ready cutouts (of {len(_cut)} in manifest, "
+                f"  -> merged {_cut_n} clean cutouts (of {_cut_ready} ready, {len(_cut)} in manifest, "
                 f"pinned @{_cut_sha[:7] if _cut_sha else 'cutouts'})"
             )
     except (urllib.error.URLError, urllib.error.HTTPError, ValueError, TimeoutError, OSError):

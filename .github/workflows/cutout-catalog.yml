@@ -175,6 +175,7 @@ jobs:
         id: cut
         run: |
           PRIO=""; [ -s priority.txt ] && PRIO="--priority-ids priority.txt"
+          python loupe-feed/test_cutout_quality.py
           python loupe-feed/cutout_catalog.py --dir cutrepo \
             --limit ${{ github.event.inputs.limit || '300' }} \
             --recheck-limit ${{ github.event.inputs.recheck_limit || '300' }} \
