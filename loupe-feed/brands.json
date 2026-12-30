@@ -1585,6 +1585,14 @@
       },
       "_titles_note": "Display titles only. The founder asked (2026-11-09 email) for shorter titles on Loupe without changing his Square listings. A new piece with no entry here shows the part of its store title before the dash.",
       "_currency_note": "First non-Shopify brand: a Square Online storefront, read by square_source.py. No /cart.js exists to probe, so the currency was verified by hand on 2026-11-09 (storefront and product API both quote yen, e.g. ¥42,500; the shop ships from Japan). One-of-a-kind reconstructed denim, stock of 1 per piece, so sold pieces are dropped (inStockOnly) rather than shown as out of stock. Added at the founder's request (Takashi Matsushima, 2026-11-05 email). Photo permission, including background-removed versions, given in writing 2026-11-09 (copyright stays with RBK Lab)."
+    },
+    {
+      "brand": "MORAE",
+      "domain": "moraejewellery.com",
+      "currency": "USD",
+      "currencyVerified": true,
+      "currencyCheckedAt": "2026-12-30",
+      "_note": "Independent jewelry label designed in Melbourne. Added at the founder's request (email, 2026-12-30). Verified before commit: 17 products, and /cart.js?country=US answers USD."
     }
   ]
 }
