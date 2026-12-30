@@ -53,6 +53,7 @@ from pathlib import Path
 
 from PIL import Image
 
+import cutout_quality
 import garment_cutout as gc
 
 PIPELINE_V = 2
@@ -246,6 +247,24 @@ def main():
     if order:
         log(f"recheck: {rdone} examined ({len(prio)} prioritised) · kept={kept} recut={recut} "
             f"demoted={demoted} rescued={rescued} fail={rfail} · {recheck_remaining} v1 cutouts left")
+
+    # Measure any cutout that has not been judged yet. Re-cuts replace their entry,
+    # so they lose the flag and are measured again. Files on disk, no network.
+    measured = rejected = 0
+    for pid, entry in items.items():
+        f = img_dir / f"{pid}.webp"
+        if entry.get("status") != "ready" or "clean" in entry or not f.exists():
+            continue
+        accessory = (by_id.get(pid) or {}).get("category") == "accessories"
+        try:
+            entry["clean"] = cutout_quality.file_is_clean(f, accessory)
+        except OSError:
+            continue
+        measured += 1
+        rejected += not entry["clean"]
+        changed = True
+    if measured:
+        log(f"quality: measured {measured}, {rejected} not clean enough to show")
 
     # Only rewrite (and thus commit) when something actually changed, so a quiet
     # night doesn't churn a fresh timestamp commit forever.

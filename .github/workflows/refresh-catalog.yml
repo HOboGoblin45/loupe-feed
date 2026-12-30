@@ -147,6 +147,7 @@ jobs:
           python test_market_signals.py
           python test_square_source.py
           python test_featured.py
+          python test_cutout_quality.py
           python test_supabase_headers.py
           python test_digest_news.py
 
