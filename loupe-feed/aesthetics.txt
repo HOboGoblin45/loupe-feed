@@ -1,0 +1,130 @@
+# Every aesthetic Create a Look knows. Add a line, push, and the app has it: no update.
+#   Name | other names, split by commas | what the clothes look like
+# A leading * puts it in the first row people see. Keep brand names and real people out of the names people see.
+
+* Coquette | coquettecore, girly, bow girl | pink bows, lace trim, ribbon, babydoll dress, ruffles, mary janes, delicate feminine
+* Office Siren | corporate siren, corpcore, sexy secretary, office core | fitted pencil skirt, tight button shirt, slim blazer, kitten heels, 90s corporate sexy tailoring
+* Old Money | quiet luxury, stealth wealth, old money style, rich girl | cashmere sweater, tailored trousers, camel coat, pearls, loafers, understated classic
+* Clean Girl | clean girl aesthetic, that girl, minimal chic | plain white tank, neutral knit set, simple gold hoops, sleek effortless basics
+* Indie Sleaze | tumblr 2010s, hipster, party girl, messy party | leather jacket, metallic mini, sheer top, skinny jeans, smudged nightlife, studs
+* Balletcore | ballet, ballerina, dancer | wrap cardigan, ballet flats, tulle skirt, leg warmers, soft pink bodysuit
+* Mob Wife | mafia wife, mob wife aesthetic | faux fur coat, leopard print, black leather, gold jewelry, glamorous loud
+* Whimsigoth | whimsical goth, 90s witch, witchy, practical magic | velvet dress, celestial print, dark florals, bell sleeves, lace, moon and star jewelry
+* Coastal Grandmother | coastal, beach house, hamptons | white linen shirt, straw hat, wide linen pants, cream cable knit, relaxed seaside
+* Dark Academia | academia, scholar, library | tweed blazer, brown plaid skirt, turtleneck, oxford shoes, wool, vintage scholarly
+* Cottagecore | cottage, farmcore, prairie, milkmaid | floral prairie dress, puff sleeves, gingham, eyelet cotton, apron style, pastoral
+* Y2K | 2000s, early 2000s, bratz, mcbling, 00s | low rise jeans, baby tee, rhinestones, butterfly top, velour, mini skirt, shiny pink
+* Downtown Girl | downtown, new york girl, manhattan, model off duty | worn leather jacket, baggy jeans, black mini skirt, knee boots, layered effortless city
+* Boho | bohemian, boho chic, hippie, free spirit | suede fringe jacket, crochet top, flowy maxi skirt, embroidered peasant blouse, clogs
+* Gothic | goth, romantic goth, vampire, vampcore | black lace gown, corset, black velvet, dramatic sleeves, platform boots, dark
+* Western | cowgirl, coastal cowgirl, cowboycore, rodeo, americana west | cowboy boots, fringe, denim, suede, embroidered western shirt, concho belt
+* Preppy | prep, ivy, ivy league, collegiate, private school | cable knit sweater, pleated skirt, polo, navy blazer, stripes, loafers
+* Scandi | scandinavian, scandi girl, copenhagen, danish | oversized blazer, colorful knit, wide jeans, playful print, chunky shoes, relaxed scandinavian
+* French Girl | parisian, paris, french, parisienne | striped tee, straight jeans, trench coat, silk scarf, ballet flats, red lip chic
+* Avant-Garde | avant garde, experimental, deconstructed, conceptual, archive fashion | sculptural asymmetric black garment, deconstructed seams, draped architectural shape
+* Fairycore | fairy, ethereal, fae, pixie | sheer iridescent layers, floaty chiffon, flower petals, wispy pastel green dress
+* Grunge | 90s grunge, seattle | flannel plaid shirt, slip dress, ripped jeans, combat boots, oversized distressed knit
+* Gorpcore | hiking, outdoorsy, granola girl, granola, outdoors | technical shell jacket, fleece, cargo pants, trail sneakers, hiking gear
+* Tomato Girl | italian summer, mediterranean, amalfi, european summer, sicily | red sundress, linen, lemon print, headscarf, basket bag, espadrilles, sun drenched
+Minimalist | minimal, minimalism, capsule wardrobe, 90s minimalism | plain slip dress, straight black trousers, clean lines, no pattern, monochrome
+Romantic | romance, soft romantic, lovecore, valentine | silk ruffled blouse, lace, rose print, satin slip dress, delicate details
+Maximalist | maximalism, more is more, dopamine dressing, colorful, eclectic | clashing prints, bright colors, big ruffles, embellished, bold accessories
+Hot Pink | barbiecore, barbie, pink girl, all pink | hot pink dress, hot pink heels, bright pink blazer, glossy
+Light Academia | light scholar | cream knit vest, beige pleated skirt, white blouse, soft brown wool, poetic
+Coastal Granddaughter | nantucket, cape cod, nautical, sailor, yacht | navy and white stripes, boat neck top, white denim, sailor collar, rope sandals
+Mermaidcore | mermaid, siren, sirencore, under the sea | iridescent sequins, shell top, sheer aqua, fishtail skirt, pearls
+Blokecore | football shirt, soccer girl, blokette, jersey | vintage football jersey, track pants, retro trainers, sporty shorts
+Tenniscore | tennis, country club, sporty prep, golf | white pleated tennis skirt, polo dress, v neck knit vest, visor, sneakers
+Athleisure | sporty, sporty chic, pilates princess, gym, pilates | sleek matching set, zip jacket, leggings, sneakers, soft jersey
+Streetwear | street style, hypebeast, skater, skate, hip hop | graphic hoodie, baggy cargo jeans, sneakers, oversized tee, bomber
+Normcore | plain, basic, dad style, everyday | straight blue jeans, grey sweatshirt, plain tee, white sneakers, ordinary
+Twee | 2010 twee, quirky, new girl, librarian | peter pan collar dress, cardigan, colored tights, polka dots, oxfords
+Rockabilly | pin up, pinup, 50s, 1950s, fifties | full swing dress, cherry print, polka dots, halter neck, cropped cardigan
+Mod | 60s, 1960s, sixties, go-go | a-line mini dress, geometric print, white go-go boots, color block
+Disco | studio 54, 70s party | gold lame, sequin jumpsuit, halter gown, platform heels, metallic flares
+70s | 1970s, seventies, retro, vintage 70s | flared jeans, suede vest, brown and orange, pointed collar shirt, platform clogs
+80s | 1980s, eighties, power dressing | strong shoulder blazer, bold color, puffed sleeve, belted waist, shiny taffeta
+90s | 1990s, nineties, supermodel | slip dress, baby tee, spaghetti straps, straight denim, black leather blazer
+20s Flapper | gatsby, art deco, 1920s, flapper, great gatsby | beaded fringe dress, drop waist, art deco pattern, long pearls
+40s | 1940s, forties, old hollywood day | belted tea dress, structured shoulders, midi skirt, round toe heels
+Old Hollywood | hollywood glamour, glamour, screen siren, red carpet | satin bias gown, long gloves, diamonds, red velvet dress
+Victorian | victoriana, edwardian, gibson girl | high lace collar, puffed sleeve blouse, corset waist, long ruffled skirt, brooch
+Regencycore | regency, bridgerton, empire waist, jane austen, austen | empire waist gown, pastel muslin, puff sleeves, ribbon, delicate gloves
+Royalcore | princess, princesscore, royalty, rococo, marie antoinette | brocade corset, big bows, pastel satin, ruffled lace gown, gold trim
+Medieval | medieval core, knight, joan of arc, castlecore, renaissance fair | chainmail, bell sleeve gown, lace up bodice, metal hardware, tapestry
+Renaissance | botticelli, milkmaid romantic, baroque, painting | square neck corset, billowing sleeves, brocade, rich jewel tones
+Fantasy | elf, elven, lord of the rings, enchanted, fantasycore | flowing green gown, cape, embroidered leaves, silver circlet
+Forest | goblincore, forestcore, mushroom, mori girl, mori, woodland | earthy layers, moss green knit, brown corduroy, mushroom print, rustic
+Witchy | witch, witchcore, occult, mystic | long black dress, crescent moon necklace, lace shawl, layered silver rings
+Vampire Romantic | dracula, gothic romance, crimson | deep red velvet, black lace, high neck, corset, blood red satin
+Corporate Goth | goth office, dark office | black tailored suit, black blouse, sharp boots, silver jewelry
+Punk | punk rock, riot grrrl | studded leather, tartan mini skirt, safety pins, ripped fishnet, band tee
+Rock Chic | rocker, rockstar girlfriend, rockstar gf, glam rock, 80s rock | black leather pants, band tee, studded belt, snakeskin boots, silver chains
+Emo | scene, scenecore, 2000s emo, mall goth | black striped top, skinny jeans, studded belt, checkered print, band tee
+Biker | moto, motorcycle, bikercore, racer, f1, motorsport | leather moto jacket, racing stripes, leather pants, buckle boots
+Cyberpunk | cyber, cybercore, futuristic, techwear, matrix, cyber y2k | shiny black vinyl, silver metallic, straps and buckles, wraparound sunglasses
+Acubi | acubi fashion, korean y2k, subversive basics, k-fashion, korean, seoul | grey layered tank, low rise cargo skirt, sheer long sleeve, slim zip up, muted tones
+Harajuku | japanese street, tokyo, japanese, decora, kawaii, kawaiicore | colorful layered clothing, cute characters, platform shoes, pastel, bright accessories
+Lolita | sweet lolita, gothic lolita style, doll dress, dollcore | bell shaped skirt, ruffled petticoat dress, lace collar, bows, mary jane platforms
+Gyaru | gal, tokyo gal, shibuya | leopard mini skirt, faux fur trim, platform boots, tight top, glam
+Fairy Kei | pastel, pastelcore, sweet pastel | pastel pink and lavender, fluffy sweater, tulle, stars, hearts
+Lagenlook | layered linen, artsy, art teacher, gallery owner, art mom, eclectic grandma | oversized linen tunic, layered loose shapes, textured scarf, statement necklace
+Eclectic Grandpa | grandpacore, grandpa, retro grandpa, eccentric grandpa | knit vest, patterned cardigan, pleated trousers, loafers, argyle
+Grandmacore | granny chic, grandma, cozy grandma, vintage granny | crochet cardigan, floral embroidery, knitted shawl, quilted jacket
+Cozy | cosy, comfy, hygge, cozycore, fall girl, autumn | chunky knit sweater, soft wool scarf, shearling boots, warm neutrals
+Hot Chocolate Girl | brown girl autumn, chocolate, espresso girl, latte dressing, latte girl | chocolate brown leather, tan knit, espresso suede, monochrome brown
+Vanilla Girl | vanilla, creamy, cloud, soft girl neutral | cream fuzzy knit, white satin, ivory lounge set, soft beige
+Cherry Girl | cherry red, red girl, burgundy girl, cherrycore | deep cherry red leather bag, burgundy knit, red heels, wine
+Blueberry Girl | blueberry milk, baby blue, blue girl, icy | soft baby blue satin, light blue knit, ice blue dress
+Strawberry Girl | strawberry, berry girl, picnic | strawberry print, pink gingham sundress, red ribbon, puff sleeve
+Butter Yellow | butter, lemon girl, sunshine | pale butter yellow dress, soft yellow knit, cream leather
+Matcha Girl | matcha, sage green, pistachio, green girl | sage green knit, pale green slip skirt, cream cotton
+All Black | black outfit, monochrome black, noir, new york black, blackout | head to toe black, black leather, black wool, sleek
+All White | white outfit, monochrome white, ivory, bridal shower, bachelorette | white dress, white satin, ivory lace, clean white
+Snow Bunny | apres ski, ski, ski chalet, winter wonderland, alpine, chalet | fair isle sweater, fuzzy boots, white faux fur, quilted jacket, ski knit
+Resort | vacation, holiday resort, beachy, tropical, island girl, cruise | printed kaftan, crochet dress, raffia bag, slide sandals, palm print
+Surfer Girl | surf, california, california girl, beach bum, malibu, socal | denim cutoffs, crochet top, bikini style top, faded tee, shell necklace
+Desert | festival, coachella, burning man, festival girl | crochet mini dress, fringe boots, beaded jewelry, sheer sand tones
+Safari | utility, explorer, military, army, utilitarian | khaki utility jacket, cargo pockets, belted olive shirt dress, tan boots
+Afrobohemian | afro boho, afrocentric, african print | bold wax print, layered beads, head wrap, flowing earthy maxi, statement earrings
+Mexican Folk | mexicana, folk, folklorico, folkloric, folk art | colorful embroidered flowers, tiered cotton skirt, peasant blouse, woven belt
+Slavic Girl | slavic, babushka, russian winter, eastern european | faux fur hat, headscarf, floral shawl, long wool coat, knee boots
+Desi | indian, south asian, bollywood, indo western | jewel tone silk, gold embroidery, mirror work, draped fabric, bangles
+Modest | modest fashion, covered, long and loose | long sleeve maxi dress, high neckline, loose layers, ankle length skirt
+Androgynous | menswear, tomboy, masculine, boyish, masc, boyfriend | oversized suit, button down shirt, tie, loose trousers, brogues
+Going Out | sexy, hot girl, baddie, club, clubwear, bodycon, femme fatale | tight mini dress, cut outs, plunging neck, stilettos, corset top
+Night Luxe | rich nightlife, champagne, cocktail, luxe, vegas | black satin slip, crystal heels, metallic clutch, sparkling mini dress
+Sequins and Sparkle | sparkle, sparkly, glitter, party, new year, nye, new years eve | sequin mini dress, silver metallic top, crystal bag, glitter heels
+Balloon Shapes | sculptural, volume, bubble hem, bubble skirt | bubble hem skirt, ballooned sleeves, puffed volume dress, rounded shape
+Ladylike | ladylike chic, tradwife, tea party, ladies who lunch, garden party, luncheon | tweed skirt suit, pearl buttons, structured handbag, a-line midi, bow blouse
+Garden Party | wedding guest, spring wedding, floral, flower girl | floral midi dress, pastel chiffon, strappy heels, flower print
+Business Casual | corporate, workwear, office, work, career girl, girlboss | tailored blazer, button down shirt, straight trousers, loafers, structured tote
+Art School | art student, arty, painter, creative | paint worn denim, odd color tights, chunky knit, workwear jacket, quirky print
+Indie | indie girl, indie kid, thrifted, thrift, vintage | vintage graphic tee, patterned knit vest, baggy colorful jeans, checkered
+Soft Girl | soft, softcore, sweet, cute | pastel cardigan, heart print, pleated mini skirt, fluffy knit, baby pink
+E-Girl | egirl, alt, alternative, alt girl, tiktok goth | striped long sleeve under black tee, plaid mini skirt, chains, platform boots
+Babydoll | baby doll, sixties doll, dolly | short babydoll dress, peter pan collar, knee socks, lace trim
+Slip Dressing | slip dress, lace slip, lingerie dressing, boudoir | silk lace slip dress, satin camisole, corset top, sheer robe
+Angelcore | angel, heavenly, cherub, angelic | white feather trim, sheer white gown, soft gold, lace, winged
+Swan | black swan, feathers, swanlake | feather trim dress, white tulle, black tutu, satin ribbons
+Circus | clowncore, clown, harlequin, carnival, whimsical | harlequin diamond print, ruffled collar, stripes, bright pompoms
+Pirate | piratecore, corsair, swashbuckler | billowing white blouse, corset belt, striped trousers, tall leather boots
+Equestrian | horse girl, horsecore, riding, polo player | riding boots, fitted hacking jacket, jodhpur trousers, quilted vest
+English Countryside | british countryside, balmoral, country house, heritage, barn jacket | waxed jacket, tweed, tartan scarf, wool knit, tall rubber boots
+Preppy Christmas | christmas, holiday, festive, christmas girl, nutcracker | tartan skirt, red velvet dress, bow blouse, green knit, gold buttons
+Leopard | animal print, cheetah, leopard print, zebra, snake print | leopard print coat, animal print skirt, snakeskin boots
+Polka Dot | dots, polka dots, spots | polka dot dress, black and white dots, dotted silk scarf
+Denim on Denim | canadian tuxedo, denim, jeans, double denim | denim jacket, blue jeans, denim maxi skirt, chambray shirt
+Leather | leather girl, all leather | black leather trench, leather skirt, leather pants, leather boots
+Lace | lacey, lacy | white lace top, lace skirt, delicate lace dress, scalloped trim
+Knitwear | knits, knit girl, crochet, handmade | hand knitted sweater, crochet dress, ribbed knit skirt, cable cardigan
+Metallic | silver, chrome, space, spacecore, galaxy, alien | silver metallic pants, chrome bag, shiny foil jacket, futuristic
+Jewel Tones | emerald, sapphire, rich color | emerald satin, sapphire velvet, deep purple silk
+Earthy | earth tones, natural, terracotta, neutral girl, nature | rust linen, olive cotton, clay brown knit, undyed wool
+Poetcore | poet, writer, tortured poet, romantic poet | billowy white poet shirt, brown waistcoat, wool trousers, satchel
+Bookish | book girl, coffee shop, fall academic, new england fall | cable knit sweater, corduroy skirt, plaid scarf, wool coat, loafers
+Vintage Americana | americana, 50s diner, varsity, retro americana, small town | varsity jacket, white tee, red gingham, blue denim, bandana
+Southern Gothic | swamp, deep south, haunted, southern | faded black lace dress, worn cotton slip, cross necklace, old boots
+Dreamy Pajama | sleepwear chic, pajama, lazy girl, bed rotting, loungewear, lounge | silky striped pajama shirt, soft drawstring pants, satin robe style
+Luxury Streetwear | luxe street, off duty luxe | oversized leather bomber, designer sneakers, wide trousers, sleek hoodie
+Quiet Artsy | intellectual, museum, curator, gallery, architect | boxy black jacket, wide cropped trousers, sculptural earrings, flat leather shoes
