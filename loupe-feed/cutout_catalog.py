@@ -248,18 +248,19 @@ def main():
         log(f"recheck: {rdone} examined ({len(prio)} prioritised) · kept={kept} recut={recut} "
             f"demoted={demoted} rescued={rescued} fail={rfail} · {recheck_remaining} v1 cutouts left")
 
-    # Measure any cutout that has not been judged yet. Re-cuts replace their entry,
-    # so they lose the flag and are measured again. Files on disk, no network.
+    # Measure any cutout that has not been judged by the current rules. Re-cuts replace
+    # their entry, so they lose the mark and are measured again. No network.
     measured = rejected = 0
     for pid, entry in items.items():
         f = img_dir / f"{pid}.webp"
-        if entry.get("status") != "ready" or "clean" in entry or not f.exists():
+        if entry.get("status") != "ready" or entry.get("q") == cutout_quality.QUALITY_V or not f.exists():
             continue
         accessory = (by_id.get(pid) or {}).get("category") == "accessories"
         try:
             entry["clean"] = cutout_quality.file_is_clean(f, accessory)
         except OSError:
             continue
+        entry["q"] = cutout_quality.QUALITY_V
         measured += 1
         rejected += not entry["clean"]
         changed = True
