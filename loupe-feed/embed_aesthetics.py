@@ -96,7 +96,7 @@ def main():
     OUT.write_text(json.dumps({
         "model": MODEL_REF,
         "dim": int(a.shape[1]),
-        "names": [{k: n[k] for k in ("name", "also", "first")} for n in names],
+        "names": [{k: n[k] for k in ("name", "also", "first", "looks")} for n in names],
         "nameVectors": pack(a, a.mean(0)),
         "words": words,
         "wordVectors": pack(w, w.mean(0)),
