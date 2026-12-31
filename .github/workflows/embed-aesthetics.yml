@@ -1,0 +1,55 @@
+name: Embed aesthetics
+
+# Runs only when someone changes the list, and commits to the branch it was pushed to.
+on:
+  push:
+    paths:
+      - loupe-feed/aesthetics.txt
+      - loupe-feed/aesthetic_words.txt
+      - loupe-feed/embed_aesthetics.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# The queue every workflow that pushes to main shares. A branch has its own.
+concurrency:
+  group: ${{ github.ref_name == 'main' && 'loupe-main-writers' || format('aesthetics-{0}', github.ref_name) }}
+  cancel-in-progress: false
+
+jobs:
+  embed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install open_clip_torch transformers numpy
+      - name: Check the list
+        working-directory: loupe-feed
+        run: python test_aesthetics.py
+      - name: Embed the list
+        working-directory: loupe-feed
+        run: python embed_aesthetics.py
+      - name: Commit aesthetics.json
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add loupe-feed/aesthetics.json
+          git diff --quiet --cached && { echo "No change."; exit 0; }
+          git commit -m "chore: refresh aesthetic vectors"
+          for i in 1 2 3; do
+            git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH" && exit 0
+            sleep 3
+          done
+          exit 1
