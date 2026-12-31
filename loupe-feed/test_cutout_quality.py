@@ -32,10 +32,14 @@ if Image:
     check("a close-up that runs off the frame is not", not looks_clean(shape((0, 40, 199, 299))))
     check("a faded matte is not", not looks_clean(shape((10, 10, 189, 289), alpha=90)))
     check("an empty cutout is not", not looks_clean(Image.new("RGBA", (50, 50), (0, 0, 0, 0))))
-    part_glass = shape((10, 10, 189, 289))
-    ImageDraw.Draw(part_glass).rectangle((10, 10, 189, 70), fill=(120, 80, 60, 100))
-    check("a part see-through accessory is clean", looks_clean(part_glass, accessory=True))
-    check("a part see-through garment is not", not looks_clean(part_glass))
+    chains = shape((10, 10, 189, 289))
+    for y in range(20, 280, 8):
+        ImageDraw.Draw(chains).line((10, y, 189, y), fill=(120, 80, 60, 100), width=2)
+    check("an accessory with thin see-through lines is clean", looks_clean(chains, accessory=True))
+    check("a garment with that much see-through is not", not looks_clean(chains))
+    smudged = shape((10, 10, 189, 289))
+    ImageDraw.Draw(smudged).rectangle((60, 40, 140, 100), fill=(200, 200, 200, 100))
+    check("an accessory with a see-through smudge is not", not looks_clean(smudged, accessory=True))
 
 check("a product shot is shown", showable({"status": "ready", "mode": "clean-hero"}))
 check("an older entry with no mode is shown", showable({"status": "ready"}))
