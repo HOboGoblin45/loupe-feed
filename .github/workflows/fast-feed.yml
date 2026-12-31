@@ -1,0 +1,80 @@
+name: Build the fast feed
+
+# loupe-feed/fast/ holds small copies of catalog.json and embeddings.json that the
+# app can open quickly (see build_fast_feed.py). It is its own workflow, not a step
+# in the catalog build, so nothing here can ever cost the archive a day.
+#
+# Runs after either file is rebuilt, and when the builder itself changes. A bot's
+# commit does not start another workflow, so this cannot loop.
+on:
+  workflow_run:
+    workflows: ["Refresh Loupe catalog", "Embed Loupe catalog"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - "loupe-feed/build_fast_feed.py"
+      - ".github/workflows/fast-feed.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# NOT the shared `loupe-main-writers` queue. That queue holds one waiting run and
+# drops the older when another arrives, and the embed run starts at the same moment
+# this one does: whichever queued second would cancel the first. This writes only
+# loupe-feed/fast/, which nothing else touches, so a rebase can never conflict.
+concurrency:
+  group: loupe-fast-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: >-
+      ${{ github.event_name != 'workflow_run'
+          || (github.event.workflow_run.conclusion == 'success'
+              && github.event.workflow_run.head_branch == 'main') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: Check the format
+        working-directory: loupe-feed
+        run: python test_fast_feed.py
+      - name: Build
+        working-directory: loupe-feed
+        run: python build_fast_feed.py
+      - name: Publish
+        run: |
+          set -euo pipefail
+          git config user.name  "loupe-catalog-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add loupe-feed/fast
+          if git diff --quiet --cached; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "chore: fast feed $(date -u +%Y-%m-%d)"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then
+              echo "Published."
+              exit 0
+            fi
+            git rebase --abort >/dev/null 2>&1 || true
+            sleep 5
+          done
+          echo "ERROR: could not publish the fast feed." >&2
+          exit 1
+      - name: Purge jsDelivr cache
+        continue-on-error: true
+        run: |
+          # The stamp last: the app must never see a new stamp beside an old file.
+          for f in head.json catalog.json looks.json stamp.json; do
+            curl -fsS "https://purge.jsdelivr.net/gh/HOboGoblin45/loupe-feed@main/loupe-feed/fast/$f" || true
+          done
