@@ -310,6 +310,82 @@
         "Stine Goya": 0.974655
       },
       "note": "Scheduled FX refresh by refresh_fx.py. Every price in these currencies steps by the brand ratio above on this day. It is our own arithmetic, never a markdown: void price comparisons across it (PRICE_EPOCHS) and never report it as a sale."
+    },
+    {
+      "day": "2027-01-01",
+      "kind": "fx-table-refresh",
+      "asOf": "2026-12-30",
+      "sources": {
+        "frankfurter(ECB)": "https://api.frankfurter.app/latest?from=USD",
+        "open.er-api.com": "https://open.er-api.com/v6/latest/USD"
+      },
+      "maxAbsPct": 3.16,
+      "rates": {
+        "SEK": {
+          "from": 0.097418,
+          "to": 0.094342,
+          "pct": -3.16
+        },
+        "DKK": {
+          "from": 0.145939,
+          "to": 0.141751,
+          "pct": -2.87
+        },
+        "EUR": {
+          "from": 1.090703,
+          "to": 1.059704,
+          "pct": -2.84
+        },
+        "GBP": {
+          "from": 1.305551,
+          "to": 1.26989,
+          "pct": -2.73
+        },
+        "AUD": {
+          "from": 0.664938,
+          "to": 0.647333,
+          "pct": -2.65
+        },
+        "NZD": {
+          "from": 0.544336,
+          "to": 0.53496,
+          "pct": -1.72
+        },
+        "TRY": {
+          "from": 0.019672,
+          "to": 0.019342,
+          "pct": -1.68
+        },
+        "JPY": {
+          "from": 0.006255,
+          "to": 0.006153,
+          "pct": -1.63
+        },
+        "EGP": {
+          "from": 0.018492,
+          "to": 0.01874,
+          "pct": 1.34
+        },
+        "CAD": {
+          "from": 0.70141,
+          "to": 0.692473,
+          "pct": -1.27
+        }
+      },
+      "brands": {
+        "Anna October": 0.971579,
+        "Darbary Paris": 0.971579,
+        "Deiji Studios": 0.973524,
+        "Donde Esteban": 0.972685,
+        "Entremains": 0.971579,
+        "Kernemilk": 0.971303,
+        "Moja Rowa": 0.971579,
+        "Phoebe Philo": 0.972685,
+        "Róhe": 0.971579,
+        "St. Agni": 0.973524,
+        "Stine Goya": 0.971303
+      },
+      "note": "Scheduled FX refresh by refresh_fx.py. Every price in these currencies steps by the brand ratio above on this day. It is our own arithmetic, never a markdown: void price comparisons across it (PRICE_EPOCHS) and never report it as a sale."
     }
   ],
   "corrections": [
